@@ -24,7 +24,7 @@ SEVERITY_MAP = {"轻度": 1, "中度": 2, "重度": 3}
 # ==============================================
 # DeepSeek 配置（把这里换成你的API Key）
 # ==============================================
-DEEPSEEK_API_KEY = "sk-1af16c475f5f4913a888c1dc96d96c5a"
+DEEPSEEK_API_KEY = "sk-real_api"
 DEEPSEEK_URL = "https://api.deepseek.com/v1/chat/completions"
 
 # ==============================================
