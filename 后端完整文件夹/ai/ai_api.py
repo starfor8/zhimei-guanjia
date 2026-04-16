@@ -13,7 +13,7 @@ model_path = r"C:\ai_data_analyzer\best.pt"
 disease_db_path = r"C:\ai_data_analyzer\ai\disease_db.json"
 
 # ===================== DeepSeek API 配置 =====================
-DEEPSEEK_API_KEY = "sk-1af16c475f5f4913a888c1dc96d96c5a"
+DEEPSEEK_API_KEY = "sk-real_api"
 client = OpenAI(
     api_key=DEEPSEEK_API_KEY,
     base_url="https://api.deepseek.com"
