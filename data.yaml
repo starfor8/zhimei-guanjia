@@ -1,0 +1,20 @@
+# 数据集根目录（你的数据集在 C:/ai_data_analyzer/strawberry_dataset）
+path: C:/ai_data_analyzer/strawberry_dataset
+
+# 训练/验证/测试集文件夹名
+train: train
+val: val
+test: test
+
+# 类别数量（你有7类）
+nc: 7
+
+# 类别名称（和你标注顺序完全一致）
+names:
+  0: Angular_LS(角斑病)
+  1: Anthracnose_FR(炭疽果腐)
+  2: Blossom_BT(花枯病)
+  3: Gray_Mold(灰霉病)
+  4: Leaf_Spot(叶斑病)
+  5: Powdery_Fruit(白粉病果)
+  6: Powdery_Leaf(白粉病叶)

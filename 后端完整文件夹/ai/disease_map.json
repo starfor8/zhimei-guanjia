@@ -1,0 +1,9 @@
+[
+  {"code":0,"yolo":"Angular_Ls","name":"角斑病"},
+  {"code":1,"yolo":"Anthracnose_FR","name":"炭疽果腐"},
+  {"code":2,"yolo":"Blossom_BT","name":"花枯病"},
+  {"code":3,"yolo":"Gray_Mold","name":"灰霉病"},
+  {"code":4,"yolo":"Leaf_Spot","name":"叶斑病"},
+  {"code":5,"yolo":"Powdery_Fruit","name":"白粉病果"},
+  {"code":6,"yolo":"Powdery_Leaf","name":"白粉病叶"}
+]
